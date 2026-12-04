@@ -7,9 +7,9 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Syncfusion.Blazor.Charts" Version="35.1.43" />
-    <PackageReference Include="Syncfusion.Blazor.Buttons" Version="35.1.43" />
-    <PackageReference Include="Syncfusion.Blazor.RangeNavigator" Version="35.1.43" />
+    <PackageReference Include="Syncfusion.Blazor.Charts" Version="35.2.15" />
+    <PackageReference Include="Syncfusion.Blazor.Buttons" Version="35.2.15" />
+    <PackageReference Include="Syncfusion.Blazor.RangeNavigator" Version="35.2.15" />
   </ItemGroup>
 
 </Project>
